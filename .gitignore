@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+saved_drawings/
+saved_notes.json
